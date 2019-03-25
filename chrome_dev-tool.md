@@ -10,7 +10,7 @@
 
 ## 各種タブ
 
-### Elements
+### [[Elements|chrome_dev-tool-elements]]
 
 ### Console
 
