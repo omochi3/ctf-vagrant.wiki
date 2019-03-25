@@ -12,18 +12,18 @@
 
 ### [[Elements|chrome_dev-tool-elements]]
 
-### Console
+### [[Console|chrome_dev-tool_console]]
 
-### Sources
+### [[Sources|chrome_dev-tool_sources]]
 
-### Network
+### [[Network|chrome_dev-tool_network]]
 
-### Performance
+### [[Performance|chrome_dev-tool_performance]]
 
-### Memory
+### [[Memory|chrome_dev-tool_memory]]
 
-### Application
+### [[Application|chrome_dev-tool_application]]
 
-### Security
+### [[Security|chrome_dev-tool_security]]
 
-### Audits
+### [[Audits|chrome_dev-tool_audits]]
